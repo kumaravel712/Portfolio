@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="A M KUMARAVEL"
+      content="width=device-width, initial-scale=1.0, maximum-scale=4.0, user-scalable=yes, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="A M Kumaravel | AI & Data Science Engineering Portfolio - Showcase of futuristic web experiences, AI projects, and engineering excellence."
+    />
+    <meta name="theme-color" content="#0f0f0f" />
+    <title>Kumaravel Portfolio</title>
+    <!-- Google Fonts: Poppins, Inter, Orbitron, Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="image.jpeg" type="image/x-icon">
+  </head>
+  <body>
+    <!-- Loader Screen -->
+    <div id="loader" class="loader">
+      <div class="loader-logo">
+        <span class="loader-text neon-text" data-text="AS">KUMARAVEL</span>
+        <div class="loader-bar"></div>
+      </div>
+    </div>
+
+    <!-- Custom Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Theme Toggle -->
+    <button
+      class="theme-toggle"
+      id="themeToggle"
+      type="button"
+      aria-label="Switch to light mode"
+      title="Switch theme"
+    >
+      <i class="fas fa-sun"></i>
+    </button>
+
+    <!-- Particles Background Container -->
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <!-- Floating Shapes -->
+    <div class="floating-shapes" aria-hidden="true">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="logo" aria-label="Aditya Sharma Home">
+          <span class="logo-text">&lt;A M Kumaravel/&gt;</span>
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a href="#home" class="nav-item active" data-section="home">Home</a>
+          <a href="#about" class="nav-item" data-section="about">About</a>
+          <a href="#skills" class="nav-item" data-section="skills">Skills</a>
+          <a href="#projects" class="nav-item" data-section="projects"
+            >Projects</a
+          >
+          <a href="#achievements" class="nav-item" data-section="achievements"
+            >Achievements</a
+          >
+          <a href="#resume" class="nav-item" data-section="resume">Resume</a>
+          <a href="#contact" class="nav-item" data-section="contact">Contact</a>
+        </div>
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero section">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">A M Kumaravel</h1>
+            <div class="typing-container">
+              <span class="static-text">I'm a </span>
+              <span id="typing-text" class="typing-text"></span>
+              <span class="cursor-blink">|</span>
+            </div>
+            <p class="hero-description">
+              Engineering student crafting futuristic Data Analytics experiences with clean
+              data and creative problem-solving.
+            </p>
+            <div class="hero-buttons">
+              <button
+                class="btn btn-primary ripple"
+                onclick="
+                  document
+                    .getElementById('resume')
+                    .scrollIntoView({ behavior: 'smooth' })
+                "
+              >
+                <span>Download Resume</span>
+               <!--resume link-->
+                <i class="btn-icon fas fa-file-pdf"></i>
+              </button>
+              <button
+                class="btn btn-outline ripple"
+                onclick="
+                  document
+                    .getElementById('contact')
+                    .scrollIntoView({ behavior: 'smooth' })
+                "
+              >
+                <span>Hire Me</span>
+                <i class="btn-icon fas fa-briefcase"></i>
+              </button>
+              <button
+                class="btn btn-glass ripple"
+                onclick="
+                  document
+                    .getElementById('contact')
+                    .scrollIntoView({ behavior: 'smooth' })
+                "
+              >
+                <span>Contact</span>
+                <i class="btn-icon fas fa-paper-plane"></i>
+              </button>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="profile-image-container">
+              <div class="rotating-ring ring-1"></div>
+              <div class="rotating-ring ring-2"></div>
+              <div class="rotating-ring ring-3"></div>
+              <div
+                class="profile-image"
+                aria-label="Profile photo of A M Kumaravel"
+              >
+                <div class="avatar-placeholder">
+                  <img src="image.jpeg" alt="A M Kumaravel Profile Image" />
+                </div>
+              </div>
+              <div class="floating-tech-icons">
+                <i class="tech-icon fas fa-brain" style="top: 10%; left: -20px"></i>
+                <i class="tech-icon fas fa-microchip" style="top: 70%; right: -25px"></i>
+                <i class="tech-icon fas fa-database" style="bottom: 10%; left: 20px"></i>
+                <i class="tech-icon fas fa-chart-pie" style="top: 5%; right: 10px"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about section reveal">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+          <div class="about-card glass-card">
+            <p class="about-text">
+              I a passionate AI and Data Science student dedicated to bridging the gap between raw data and intelligent decision-making. I love building products that don't just look stunning, but are backed by predictive modeling and rigorous data analysis to solve real-world problems." .
+            </p>
+            <div class="education-timeline">
+              <div class="timeline-item">
+                <span class="timeline-year">2023 - 2027</span>
+                <h4>B.Tech in Computer Science[AI&DS]</h4>
+                <p>Siddhartha Institute of Engineering & Technology,Puttur</p>
+                <p>JNTU University • CGPA: 8.9/10</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-year">2021 - 2023</span>
+                <h4>Board of Intermediate Education
+                </h4>
+                <p>Sri Sai Vivekananda Junior College • CGPA: 89.4%</p>
+              </div>
+            </div>
+            <p class="career-objective">
+              <strong>Career Objective:</strong> Dedicated AI & Data Science student seeking a Python Developer or Data Analyst role. Proficient in building data-driven solutions and leveraging machine learning to solve complex problems."
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="skills section reveal">
+        <h2 class="section-title">Skills & Tools</h2>
+        <div class="skills-grid">
+          <div class="skill-category glass-card">
+            <h3>Python Libraries</h3>
+            <div class="skill-bars">
+              <div class="skill" data-percent="90">
+                <span>NumPy</span>
+                <div class="bar"><div class="fill"></div></div>
+              </div>
+              <div class="skill" data-percent="80">
+                <span>Matplotlib</span>
+                <div class="bar"><div class="fill"></div></div>
+              </div>
+              <div class="skill" data-percent="80">
+                <span>Pandas</span>
+                <div class="bar"><div class="fill"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category glass-card">
+            <h3>Data Analytics Skills</h3>
+            <div class="skill-bars">
+              <div class="skill" data-percent="90">
+                <span>Data Cleaning</span>
+                <div class="bar"><div class="fill"></div></div>
+              </div>
+              <div class="skill" data-percent="80">
+                <span>Statistical Analysis</span>
+                <div class="bar"><div class="fill"></div></div>
+              </div>
+              <div class="skill" data-percent="80">
+                <span>Data Visualization</span>
+                <div class="bar"><div class="fill"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category glass-card">
+            <h3>Database</h3>
+            <div class="skill-bars">
+              <div class="skill" data-percent="90">
+                <span>MongoDB</span>
+                <div class="bar"><div class="fill"></div></div>
+              </div>
+              <div class="skill" data-percent="80">
+                <span>MySQL</span>
+                <div class="bar"><div class="fill"></div></div>
+              </div>
+              <div class="skill" data-percent="80">
+                <span>PostgreSQL</span>
+                <div class="bar"><div class="fill"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category glass-card">
+            <h3>Languages & Tools</h3>
+            <div class="skill-bars">
+              <div class="skill" data-percent="90">
+                <span>Python</span>
+                <div class="bar"><div class="fill"></div></div>
+              </div>
+              <div class="skill" data-percent="80">
+                <span>Jupyter Notebook</span>
+                <div class="bar"><div class="fill"></div></div>
+              </div>
+              <div class="skill" data-percent="80">
+                <span>VS Code</span>
+                <div class="bar"><div class="fill"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="projects section">
+        <h2 class="section-title">Projects</h2>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Python</button>
+          <button class="filter-btn" data-filter="ai">SQL</button>
+          <button class="filter-btn" data-filter="web">Power BI</button>
+          <button class="filter-btn" data-filter="ai">Tableau</button>
+        </div>
+        <div class="projects-grid">
+          <div class="project-card glass-card reveal" data-category="ai">
+            <div class="project-image">
+              <img src="ai_resume_builder_preview.png" alt="AI Resume Builder" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px; position: absolute; top: 0; left: 0;">
+            </div>
+            <h3>AI Resume Builder</h3>
+            <p>Smart resume generator with AI suggestions.</p>
+            <div class="project-tech">
+              <span>Python</span><span>Flask</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-small" onclick="openProjectModal(this)">
+                Details
+              </button>
+              <a href="#" class="btn-small btn-view" target="_blank">View</a>
+            </div>
+          </div>
+          <div class="project-card glass-card reveal" data-category="web">
+            <div class="project-image">
+              <img src="bug_reporting_preview.png" alt="Bug Reporting Tool" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px; position: absolute; top: 0; left: 0;">
+            </div>
+            <h3>Bug Reporting Tool</h3>
+            <p>Track and manage software bugs efficiently.</p>
+            <div class="project-tech"><span>PHP</span><span>MySQL</span></div>
+            <div class="project-actions">
+              <button class="btn-small" onclick="openProjectModal(this)">
+                Details
+              </button>
+              <a href="#" class="btn-small btn-view" target="_blank">View</a>
+            </div>
+          </div>
+          <div class="project-card glass-card reveal" data-category="web">
+            <div class="project-image">
+              <img src="quiz_app_preview.png" alt="Dynamic Quiz App" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px; position: absolute; top: 0; left: 0;">
+            </div>
+            <h3>Dynamic Quiz App</h3>
+            <p>Interactive quiz with real-time scoring.</p>
+            <div class="project-tech">
+              <span>JavaScript</span><span>CSS</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-small" onclick="openProjectModal(this)">
+                Details
+              </button>
+              <a href="#" class="btn-small btn-view" target="_blank">View</a>
+            </div>
+          </div>
+          <div class="project-card glass-card reveal" data-category="web">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=2073&auto=format&fit=crop" alt="Live Cricket Score" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px; position: absolute; top: 0; left: 0;">
+            </div>
+            <h3>Live Cricket Score</h3>
+            <p>Real-time score updates via API.</p>
+            <div class="project-tech"><span>HTML</span><span>JS</span></div>
+            <div class="project-actions">
+              <button class="btn-small" onclick="openProjectModal(this)">
+                Details
+              </button>
+              <a href="#" class="btn-small btn-view" target="_blank">View</a>
+            </div>
+          </div>
+          <div class="project-card glass-card reveal" data-category="ai">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1589254065878-42c9da997008?q=80&w=2070&auto=format&fit=crop" alt="AI Book to Audio" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px; position: absolute; top: 0; left: 0;">
+            </div>
+            <h3>AI Book to Audio</h3>
+            <p>Convert text books into audiobooks using AI.</p>
+            <div class="project-tech"><span>Python</span><span>TTS</span></div>
+            <div class="project-actions">
+              <button class="btn-small" onclick="openProjectModal(this)">
+                Details
+              </button>
+              <a href="#" class="btn-small btn-view" target="_blank">View</a>
+            </div>
+          </div>
+          <div class="project-card glass-card reveal" data-category="web">
+            <div class="project-image">
+              <img src="smart_attendance_preview.png" alt="Smart Attendance" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px; position: absolute; top: 0; left: 0;">
+            </div>
+            <h3>Smart Attendance</h3>
+            <p>Face recognition attendance system.</p>
+            <div class="project-tech">
+              <span>Python</span><span>OpenCV</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-small" onclick="openProjectModal(this)">
+                Details
+              </button>
+              <a href="#" class="btn-small btn-view" target="_blank">View</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Achievements Section -->
+      <section id="achievements" class="achievements section reveal">
+        <h2 class="section-title">Achievements</h2>
+        <div class="achievement-counters">
+          <div class="counter-card glass-card">
+            <span class="counter" data-target="5">0</span>
+            <p>Certifications</p>
+          </div>
+          <div class="counter-card glass-card">
+            <span class="counter" data-target="3">0</span>
+            <p>Hackathons</p>
+          </div>
+          <div class="counter-card glass-card">
+            <span class="counter" data-target="8">0</span>
+            <p>Workshops</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resume Section -->
+      <section id="resume" class="resume section">
+        <h2 class="section-title">Resume</h2>
+        <div class="resume-card glass-card">
+          <div class="resume-preview">
+            <i class="resume-icon fas fa-file-lines"></i>
+            <h3>Aditya_Sharma_Resume.pdf</h3>
+            <p>ATS-friendly • Updated 2026</p>
+          </div>
+          <button
+            class="btn btn-primary ripple"
+            onclick="alert('Resume download started!')"
+          >
+            Download CV
+          </button>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact section">
+        <div class="section-header fade-up">
+          <h2 class="section-title">Let's Work Together</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info glass-card fade-left">
+            <h3>Have a project in mind?</h3>
+            <p>
+              I'm always open to discussing new projects, creative ideas, or
+              opportunities to be part of your vision.
+            </p>
+            <div class="contact-detail">
+              <div class="contact-icon"><i class="fas fa-user"></i></div>
+              <div>
+                <h4>Name</h4>
+                <span>A M Kumaravel</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4>Email</h4>
+                <span>amkumaravel5@gmail.com</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <h4>Phone</h4>
+                <span>9573183671</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <h4>Address</h4>
+                <span
+                  >New Street, Chinthala Pattadai, Nagari Mandal, Chittoor
+                  District, AP</span>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="https://www.instagram.com/kumaravel_a_m?igsh=cnBlMTVsM3RyZHNp" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="https://wa.me/919573183671" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+              <a href="https://www.linkedin.com/in/a-m-kumaravel-95b04b38b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+              <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="contact-form glass-card fade-right">
+            <form id="contactForm">
+              <div class="input-group">
+                <input type="text" id="name" placeholder="Your Name" required />
+              </div>
+              <div class="input-group">
+                <input type="email" id="email" placeholder="Email" required />
+              </div>
+              <div class="input-group">
+                <textarea
+                  id="message"
+                  rows="5"
+                  placeholder="Your Message"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary ripple">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    
+
+    <footer class="footer">
+      <p>© 2026 A M Kumaravel. All rights reserved.</p>
+      <button
+        class="back-to-top"
+        onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+      >
+        <i class="fas fa-chevron-up"></i>
+      </button>
+    </footer>
+
+    <div class="modal" id="projectModal">
+      <div class="modal-container glass-card">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <div class="modal-layout">
+          <div class="modal-left">
+            <div class="modal-image-wrapper">
+              <img id="modalImage" src="" alt="Project Preview">
+            </div>
+          </div>
+          <div class="modal-right">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDescription"></p>
+            <div class="modal-tech-list" id="modalTech"></div>
+            <div class="modal-footer">
+              <a href="#" id="modalViewBtn" class="btn btn-primary ripple" target="_blank">Live Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
