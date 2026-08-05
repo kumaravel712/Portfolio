@@ -671,17 +671,21 @@ p {
   height: 100%;
 }
 .project-image {
-  height: 150px;
+  min-height: 180px;
+  width: 100%;
   background: linear-gradient(45deg, #1a1a1a, #252525);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 3rem;
+  display: block;
   border-radius: 15px;
   margin-bottom: 1.5rem;
   border: 1px solid var(--glass-border);
   position: relative;
   overflow: hidden;
+}
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 .project-image i {
   color: var(--cyan-neon);
@@ -734,28 +738,152 @@ p {
   color: #000 !important;
 }
 
-/* Achievements */
-.achievement-counters {
+/* Achievements Section */
+
+#achievements {
+  background: transparent;
+}
+
+
+/* Achievement Filters */
+
+.achievement-filters {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.achievement-btn {
+  background: transparent;
+  border: 1px solid var(--cyan-neon);
+  color: var(--cyan-neon);
+  padding: 0.5rem 1.5rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.achievement-btn:hover {
+  background: rgba(0, 240, 255, 0.1);
+}
+
+.achievement-btn.active {
+  background: var(--cyan-neon);
+  color: #000;
+}
+
+
+/* Achievement Grid */
+
+.achievement-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 2rem;
 }
-.counter-card {
-  text-align: center;
+
+
+/* Achievement Card */
+
+.achievement-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.5rem;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid var(--glass-border);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
 }
-.counter {
-  font-family: var(--font-orbitron);
-  font-size: 3rem;
-  font-weight: 700;
-  color: var(--cyan-neon);
-  display: block;
+
+
+.achievement-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--cyan-neon);
+}
+
+
+/* Certificate Image */
+
+.certificate-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--glass-border);
+}
+
+
+/* Achievement Text */
+
+.achievement-card h3 {
+  margin-bottom: 0.8rem;
+}
+
+.achievement-card p {
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+
+/* Buttons */
+
+.achievement-actions {
+  margin-top: auto;
+  display: flex;
+  gap: 1rem;
+}
+
+
+.achievement-actions .btn-small {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+}
+
+
+.btn-certificate {
+  background: rgba(0,240,255,0.1) !important;
+  color: var(--cyan-neon) !important;
+  border: 1px solid var(--cyan-neon) !important;
+}
+
+
+.btn-certificate:hover {
+  background: var(--cyan-neon) !important;
+  color: #000 !important;
 }
 
 /* Resume Section */
+.resume-grid {
+  display: grid;
+  place-items: center;
+  padding: 3rem 0;
+}
 .resume-card {
-  max-width: 500px;
-  margin: 0 auto;
+  width: min(520px, 100%);
+  padding: 2rem;
   text-align: center;
+  display: grid;
+  gap: 1rem;
+}
+.resume-card h3 {
+  font-size: 1.5rem;
+}
+.resume-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.6rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.resume-btn i {
+  font-size: 1rem;
 }
 .resume-preview {
   margin-bottom: 2rem;

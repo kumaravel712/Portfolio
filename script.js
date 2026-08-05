@@ -117,11 +117,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // ----- TYPING EFFECT -----
   const roles = [
+    "Data Science Enthusiast",
+    "AI & Data Science Student",
     "Engineering Student",
-    "Frontend Developer",
+    "Data Scientist",
+  "Machine Learning Engineer",
+  "Artificial Intelligence Engineer",
+  "Data Analytics Specialist",
+  "Business Intelligence Developer",
+  "Python & SQL Developer",
     "Problem Solver",
     "Tech Enthusiast",
-    "AI Learner",
+    "Data Analyst in Training",
   ];
   let roleIndex = 0,
     charIndex = 0,
@@ -250,7 +257,8 @@ document.addEventListener("DOMContentLoaded", () => {
       btn.classList.add("active");
       const filter = btn.dataset.filter;
       projectCards.forEach((card) => {
-        if (filter === "all" || card.dataset.category === filter) {
+        const categories = (card.dataset.category || "").split(" ");
+        if (filter === "all" || categories.includes(filter)) {
           card.style.display = "block";
         } else {
           card.style.display = "none";
@@ -311,4 +319,27 @@ document.addEventListener("DOMContentLoaded", () => {
     e.target.reset();
   });
 
+});
+const achievementBtns = document.querySelectorAll(".achievement-btn");
+const achievementCards = document.querySelectorAll(".achievement-card");
+
+achievementBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+
+        achievementBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        const filter = btn.getAttribute("data-filter");
+
+        achievementCards.forEach(card => {
+
+            if (filter === "all" || card.dataset.category === filter) {
+                card.style.display = "";
+            } else {
+                card.style.display = "none";
+            }
+
+        });
+
+    });
 });
