@@ -79,7 +79,7 @@ portfolio/
 **A M Kumaravel**
 
 * 🌐 Portfolio:https://kumaravel-portfolio-07.vercel.app/
-* 💼 LinkedIn: https://www.linkedin.com/in/kumaravel712/
+* 💼 LinkedIn: 💼 LinkedIn:https://www.linkedin.com/in/a-m-kumaravel-95b04b38b?utm_source=share_via&utm_content=profile&utm_medium=member_android
 * 🐙 GitHub: https://github.com/kumaravel712
 
 ## ⭐ Support
