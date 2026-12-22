@@ -1,32 +1,27 @@
 // script.js - Advanced animations, interactions, and dynamic effects
 
 document.addEventListener("DOMContentLoaded", () => {
-  // ----- THEME TOGGLE -----
+  // ----- COLOR THEME TOGGLE -----
   const themeToggle = document.getElementById("themeToggle");
-  const savedTheme = localStorage.getItem("portfolioTheme");
+  const themeColor = document.querySelector('meta[name="theme-color"]');
 
-  if (savedTheme === "light") {
-    document.body.classList.add("light-mode");
-  }
-
-  function updateThemeToggle() {
-    const isLight = document.body.classList.contains("light-mode");
-    themeToggle.innerHTML = isLight
-      ? '<i class="fas fa-moon"></i>'
-      : '<i class="fas fa-sun"></i>';
+  function setTheme(isDark) {
+    document.documentElement.classList.toggle("dark-mode", isDark);
+    themeToggle.innerHTML = isDark
+      ? '<i class="fas fa-sun" aria-hidden="true"></i>'
+      : '<i class="fas fa-moon" aria-hidden="true"></i>';
     themeToggle.setAttribute(
       "aria-label",
-      isLight ? "Switch to dark mode" : "Switch to light mode"
+      isDark ? "Switch to light mode" : "Switch to dark mode",
     );
+    themeColor.setAttribute("content", isDark ? "#0c0c0c" : "#f4f1ee");
   }
 
-  updateThemeToggle();
-
+  setTheme(localStorage.getItem("portfolioTheme") === "dark");
   themeToggle.addEventListener("click", () => {
-    document.body.classList.toggle("light-mode");
-    const isLight = document.body.classList.contains("light-mode");
-    localStorage.setItem("portfolioTheme", isLight ? "light" : "dark");
-    updateThemeToggle();
+    const isDark = !document.documentElement.classList.contains("dark-mode");
+    setTheme(isDark);
+    localStorage.setItem("portfolioTheme", isDark ? "dark" : "light");
   });
 
   // ----- LOADER -----
@@ -71,7 +66,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
     }
     draw() {
-      ctx.fillStyle = "rgba(0, 240, 255, 0.7)";
+      ctx.fillStyle = "rgba(195, 50, 12, 0.55)";
       ctx.beginPath();
       ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
       ctx.fill();
@@ -84,7 +79,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const dy = particles[i].y - particles[j].y;
         const distance = Math.sqrt(dx * dx + dy * dy);
         if (distance < 120) {
-          ctx.strokeStyle = `rgba(0, 240, 255, ${1 - distance / 120})`;
+          ctx.strokeStyle = `rgba(195, 50, 12, ${0.7 * (1 - distance / 120)})`;
           ctx.lineWidth = 0.5;
           ctx.beginPath();
           ctx.moveTo(particles[i].x, particles[i].y);
