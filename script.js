@@ -30,12 +30,12 @@ document.addEventListener("DOMContentLoaded", () => {
     setTimeout(() => loader.classList.add("hidden"), 1200);
   });
 
-  // ----- CURSOR GLOW -----
-  const cursorGlow = document.getElementById("cursorGlow");
+  // ----- CURSOR GLOW ----
+  /*const cursorGlow = document.getElementById("cursorGlow");
   document.addEventListener("mousemove", (e) => {
     cursorGlow.style.left = e.clientX + "px";
     cursorGlow.style.top = e.clientY + "px";
-  });
+  });*/
 
   // ----- SCROLL PROGRESS -----
   window.addEventListener("scroll", () => {
@@ -269,7 +269,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const description = card.querySelector("p").textContent;
     const imgSrc = card.querySelector("img") ? card.querySelector("img").src : "";
     const tech = card.querySelectorAll(".project-tech span");
-    const viewUrl = card.querySelector(".btn-view").href;
+    const viewUrl = card.querySelector(".btn-view").getAttribute("href");
 
     document.getElementById("modalTitle").textContent = title;
     document.getElementById("modalDescription").textContent =
@@ -280,7 +280,9 @@ document.addEventListener("DOMContentLoaded", () => {
         .join(", ") +
       ".";
     document.getElementById("modalImage").src = imgSrc;
-    document.getElementById("modalViewBtn").href = viewUrl;
+    if (document.getElementById("modalViewBtn")) {
+      document.getElementById("modalViewBtn").href = viewUrl;
+    }
 
     const techList = document.getElementById("modalTech");
     techList.innerHTML = "";

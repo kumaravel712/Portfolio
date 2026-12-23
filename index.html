@@ -31,8 +31,8 @@
       </div>
     </div>
 
-    <!-- Custom Cursor Glow -->
-    <div class="cursor-glow" id="cursorGlow"></div>
+    <!-- Custom Cursor Glow 
+    <div class="cursor-glow" id="cursorGlow"></div>-->
 
     <!-- Scroll Progress Indicator -->
     <div class="scroll-progress" id="scrollProgress"></div> 
@@ -105,11 +105,21 @@
               data, predictive insights, and creative problem-solving.
             </p>
             <div class="hero-buttons">
-              <a class="btn btn-primary ripple" href="#resume">
+              <a
+                class="btn btn-primary ripple"
+                href="assets/resume/A_M_Kumaravel%20(1).pdf"
+                target="_blank"
+                rel="noopener"
+              >
                 <span>View Resume</span>
                 <i class="btn-icon fas fa-file-pdf"></i>
               </a>
-              <a class="btn btn-outline ripple" href="#contact">
+              <a
+                class="btn btn-outline ripple"
+                href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=amkumaravel5@gmail.com&amp;su=Hiring%20Enquiry"
+                target="_blank"
+                rel="noopener"
+              >
                 <span>Hire Me</span>
                 <i class="btn-icon fas fa-briefcase"></i>
               </a>
@@ -169,9 +179,15 @@
           <div class="timeline-item">
             <span class="timeline-year">2021 - 2023</span>
             <h4>Board of Intermediate Education</h4>
-            <p>Sri Sai Vivekananda Junior College • CGPA: 8.94/10</p>
+            <p>Sri Sai Vivekananda Junior College, nAGARI(517590) • 89.4%</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">2020 - 2021</span>
+            <h4>Secondary School Certificate (SSC)</h4>
+            <p> Z P High School Chinthalapatteda, Chittoor • 90.5%</p>
           </div>
         </div>
+          
       </section>
 
       <!-- Skills Section -->
@@ -191,7 +207,8 @@
         <li>Python</li>
         <li>SQL</li>
         <li>MySQL</li>
-        <li>C</li>
+        <li>HTML</li>
+        <LI>DSA (Learning)</LI>
       </ul>
     </article>
 
@@ -244,6 +261,7 @@
     <li>GitHub</li>
     <li>Jupyter Notebook</li>
     <li>VS Code</li>
+    <li>FastAPI</li>
   </ul>
 </article>
 
@@ -282,20 +300,27 @@
               <a
                 href="https://github.com/kumaravel712/student-placement-analytics"
                 target="_blank"
+                rel="noopener"
                 class="btn-small"
               >GitHub</a>
-              <a href="#" onclick="openProjectModal(this)" class="btn-small btn-view">View Details</a>
+              <a
+                href="Image/Student Placement Analaysis.jpeg"
+                class="btn-small btn-view"
+                onclick="openProjectModal(this); return false;"
+              >View Details</a>
             </div>
           </div>
 
           <div class="project-card glass-card" data-category="python powerbi excel">
             <div class="project-image">
-              <img src="Image/" alt="Movie Recommendation System" />
+              <img src="Image/Skill_Ready Dashboard.png" alt="Skill Ready AI Career Platform" />
             </div>
-            <h3>AI Movie Recommendation System</h3>
+            <h3>Skill Ready -AI Career Platform</h3>
             <p>
-              Developed a hybrid movie recommendation engine using collaborative
-              filtering and content-based filtering with an interactive web app.
+              Project work includes skill-level tracking, resume analysis, career roadmaps, and job-alert concepts.
+Built an AI-powered career platform supporting 20+ career roadmaps (Data Scientist, AI Engineer, and more), tested across 50+ resume analyses.
+Deployed the application using Vercel and managed source code with GitHub.
+
             </p>
             <div class="project-tech">
               <span>Python</span>
@@ -304,12 +329,13 @@
               <span>Streamlit</span>
             </div>
             <div class="project-actions">
-              <a
-                href="https://github.com/YOUR_USERNAME/movie-recommendation-engine"
-                target="_blank"
-                class="btn-small"
-              >GitHub</a>
-              <a href="#" onclick="openProjectModal(this)" class="btn-small btn-view">View Details</a>
+              <a href="https://github.com/kumaravel712" target="_blank" rel="noopener" class="btn-small">GitHub</a>
+              <a href="https://skill-ready.vercel.app/"
+   class="btn-small btn-view"
+   target="_blank"
+   rel="noopener noreferrer">
+  View Details
+</a>
             </div>
           </div>
 
@@ -330,8 +356,7 @@
               <span>SQL</span>
             </div>
             <div class="project-actions">
-              <a href="#" class="btn-small" target="_blank">GitHub</a>
-              <a href="#" onclick="openProjectModal(this)" class="btn-small btn-view">View Details</a>
+              <a href="Image/netflix.png" class="btn-small btn-view" onclick="openProjectModal(this); return false;">View Details</a>
             </div>
           </div>
 
@@ -350,8 +375,7 @@
               <span>Excel</span>
             </div>
             <div class="project-actions">
-              <a href="#" class="btn-small" target="_blank">GitHub</a>
-              <a href="#" onclick="openProjectModal(this)" class="btn-small btn-view">View Details</a>
+              <a href="Image/kumar sales dashboard.png" class="btn-small btn-view" onclick="openProjectModal(this); return false;">View Details</a>
             </div>
           </div>
 
@@ -372,43 +396,76 @@
 
     <div class="achievement-grid">
 
-        <!-- Certification 1 -->
         <div class="achievement-card glass-card" data-category="certification">
-
-            <img src="Image/Data Science & Analytics.jpeg"
-                 alt="Data Science Certificate"
-                 class="certificate-img">
-
-            <h3>Data Science & Analytics</h3>
-
-            <p>Completed Data Science & Analytics Certification.</p>
-
+            <img src="Image/Data Science &amp; Analytics.jpeg" alt="Data Science and Analytics Certificate" class="certificate-img">
+            <h3>Data Science &amp; Analytics</h3>
+            <p>Completed Data Science &amp; Analytics Certification.</p>
         </div>
 
-        <!-- Certification 2 -->
         <div class="achievement-card glass-card" data-category="certification">
-
-            <img src="Image/python for Data Science.jpeg"
-                 alt="IBM Python Certificate"
-                 class="certificate-img">
-
-            <h3>IBM Python for Data Science</h3>
-
-            <p>Completed IBM Python for Data Science Certification.</p>
-
+            <img src="Image/python for Data Science.jpeg" alt="Python for Data Science Certificate" class="certificate-img">
+            <h3>Python for Data Science</h3>
+            <p>Completed Python for Data Science Certification.</p>
         </div>
 
-        <!-- Certification 3 -->
         <div class="achievement-card glass-card" data-category="certification">
+            <img src="Image/Google Data Analytics.jpeg" alt="Google Data Analytics Certificate" class="certificate-img">
+            <h3>Google Data Analytics</h3>
+            <p>Completed Google Data Analytics Certification.</p>
+        </div>
 
-            <img src="Image/Google Data Analytics.jpeg"
-                 alt="Google Analytics"
-                 class="certificate-img">
+        <div class="achievement-card glass-card" data-category="certification">
+            <img src="Image/SQL.jpeg" alt="SQL Certificate" class="certificate-img">
+            <h3>SQL</h3>
+            <p>Completed SQL Certification.</p>
+        </div>
 
-            <h3>Google Analytics</h3>
+        <div class="achievement-card glass-card" data-category="certification">
+            <img src="Image/Basic Exploratory Data Analysis.jpeg" alt="Basic Exploratory Data Analysis Certificate" class="certificate-img">
+            <h3>Basic Exploratory Data Analysis</h3>
+            <p>Completed Basic Exploratory Data Analysis Certification.</p>
+        </div>
 
-            <p>Completed Google Analytics Certification.</p>
+        <div class="achievement-card glass-card" data-category="certification">
+            <img src="Image/Data Fundamental.jpeg" alt="Data Fundamental Certificate" class="certificate-img">
+            <h3>Data Fundamental</h3>
+            <p>Completed Data Fundamental Certification.</p>
+        </div>
 
+        <div class="achievement-card glass-card" data-category="internship">
+            <img src="Image/Data Science Job simulation.jpeg" alt="Data Science Job Simulation Certificate" class="certificate-img">
+            <h3>Data Science Job Simulation</h3>
+            <p>Completed a Data Science Job Simulation.</p>
+        </div>
+
+        <div class="achievement-card glass-card" data-category="certification">
+            <img src="Image/GIT&amp;GIT HUB.jpeg" alt="Git and GitHub Certificate" class="certificate-img">
+            <h3>Git &amp; GitHub</h3>
+            <p>Completed Git and GitHub Certification.</p>
+        </div>
+
+        <div class="achievement-card glass-card" data-category="certification">
+            <img src="Image/NPTL IOT.jpeg" alt="NPTEL Internet of Things Certificate" class="certificate-img">
+            <h3>NPTEL Internet of Things</h3>
+            <p>Completed the NPTEL Internet of Things course.</p>
+        </div>
+
+        <div class="achievement-card glass-card" data-category="certification">
+            <img src="Image/NPTEL OS.jpeg" alt="NPTEL Operating Systems Certificate" class="certificate-img">
+            <h3>NPTEL Operating Systems</h3>
+            <p>Completed the NPTEL Operating Systems course.</p>
+        </div>
+
+        <div class="achievement-card glass-card" data-category="workshop">
+            <img src="Image/Secure and Exchange Board of India.jpeg" alt="Secure and Exchange Board of India Workshop" class="certificate-img">
+            <h3>Secure and Exchange Board of India</h3>
+            <p>Participated in the Secure and Exchange Board of India Workshop.</p>
+        </div>
+
+        <div class="achievement-card glass-card" data-category="workshop">
+            <img src="Image/Carrer Development.jpeg" alt="Career Development Workshop" class="certificate-img">
+            <h3>Career Development</h3>
+            <p>Participated in a Career Development Workshop.</p>
         </div>
 
         <!-- Internship -->
@@ -425,19 +482,13 @@
 
         </div>
 
-        <!-- Workshop 
+        <!-- Workshop -->
         <div class="achievement-card glass-card" data-category="workshop">
-
-            <img src="Image/workshop1.jpg"
-                 alt="Workshop"
-                 class="certificate-img">
-
-            <h3>Machine Learning Workshop</h3>
-
-            <p>Hands-on workshop on Machine Learning using Python.</p>
-
+            <img src="Image/ENVC .jpeg" alt="ENVC Workshop" class="certificate-img">
+            <h3>ENVC Workshop</h3>
+            <p>Participated in the ENVC Workshop.</p>
         </div>
-        -->
+      
     </div>
 </section>
 <!-- Resume Section -->
@@ -445,9 +496,9 @@
   <h2 class="section-title">Resume</h2>
   <div class="resume-grid">
     <div class="resume-card glass-card">
-      <h3>Kumaravel_Resume.pdf</h3>
+      <h3>A_M_Kumaravel (1).pdf</h3>
       <p>ATS-friendly • Updated 2026</p>
-      <a href="assets/resume/kumaravel_resume.pdf" class="resume-btn btn btn-primary ripple" download>
+      <a href="assets/resume/A_M_Kumaravel%20(1).pdf" class="resume-btn btn btn-primary ripple" download="A_M_Kumaravel.pdf">
         <i class="fas fa-download"></i>
         Download CV
       </a>
@@ -548,17 +599,14 @@
       <div class="modal-container glass-card">
         <span class="modal-close" onclick="closeModal()">&times;</span>
         <div class="modal-layout">
-          <div class="modal-left">
-            <div class="modal-image-wrapper">
-              <img id="modalImage" src="" alt="Project Preview">
-            </div>
-          </div>
           <div class="modal-right">
             <h3 id="modalTitle"></h3>
             <p id="modalDescription"></p>
             <div class="modal-tech-list" id="modalTech"></div>
-            <div class="modal-footer">
-              <a href="#" id="modalViewBtn" class="btn btn-primary ripple" target="_blank">Live Demo</a>
+          </div>
+          <div class="modal-left">
+            <div class="modal-image-wrapper">
+              <img id="modalImage" src="" alt="Project Preview">
             </div>
           </div>
         </div>
