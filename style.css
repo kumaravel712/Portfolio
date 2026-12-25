@@ -2417,31 +2417,3 @@ main,
     padding-left: 0.75rem;
   }
 }
-
-/*mobileview*/
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  max-width: 100%;
-}
-
-img, video {
-  max-width: 100%;
-  height: auto;
-}
-
-@media (max-width: 768px) {
-  .projects-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-  }
-
-  .project-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-}
