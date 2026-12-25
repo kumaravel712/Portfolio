@@ -152,9 +152,11 @@ document.addEventListener("DOMContentLoaded", () => {
   hamburger.addEventListener("click", () => {
     navLinks.classList.toggle("active");
     hamburger.classList.toggle("active");
+    const isOpen = navLinks.classList.contains("active");
+    hamburger.setAttribute("aria-expanded", isOpen);
     hamburger.setAttribute(
-      "aria-expanded",
-      navLinks.classList.contains("active"),
+      "aria-label",
+      isOpen ? "Close navigation menu" : "Open navigation menu",
     );
   });
 
@@ -163,6 +165,8 @@ document.addEventListener("DOMContentLoaded", () => {
     link.addEventListener("click", () => {
       navLinks.classList.remove("active");
       hamburger.classList.remove("active");
+      hamburger.setAttribute("aria-expanded", "false");
+      hamburger.setAttribute("aria-label", "Open navigation menu");
     });
   });
 
